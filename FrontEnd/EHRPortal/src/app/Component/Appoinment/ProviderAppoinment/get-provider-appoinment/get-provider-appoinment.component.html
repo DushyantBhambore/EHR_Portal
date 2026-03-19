@@ -1,0 +1,86 @@
+<div class="container" style="text-align: center;">
+    <h1 style="margin-bottom: 20px;">Appointments</h1>
+    <div class="row justify-content-center">
+        <mat-card class="example-card" *ngFor="let ap of appoinmentdata" appearance="outlined" style="max-width: 500px; margin: 20px;">
+            <mat-card-header>
+                <mat-card-title-group>
+                    <mat-card-title>
+                        <div *ngFor="let patient of getallpatientdata">
+                            <ng-container *ngIf="patient.userId == ap.patientId">
+                                <p class="appointment-text">Patient Name: {{patient.firstName + ' ' + patient.lastName}}</p>
+                                <img mat-card-sm-image src="{{patient.imageFile}}" class="doctor-img">
+                            </ng-container>
+                        </div>
+                    </mat-card-title>
+                    <mat-card-subtitle>
+                        <p class="appointment-text">Appointment Date: {{ap.appointmentDate | date: 'shortDate'}}</p>
+                        <p class="appointment-text">Appointment Time:{{ap.appinementTime| date:'shortTime'}}</p>
+                        <p [style.color]="ap.appointmentStatus === 'Scheduled' ? 'green' : 'red'" class="appointment-text">Appointment Status: {{ap.appointmentStatus}}</p>
+                        <p class="appointment-text">Chief Complaint: {{ap.chiefcomplaint}}</p>
+                    </mat-card-subtitle>
+                </mat-card-title-group>     
+            </mat-card-header>
+            <mat-card-actions class="action-buttons">
+                <button mat-raised-button (click)="openDialog(ap.appoinemntId)"  color="primary">Edit</button>
+                <span class="action-spacing"></span>
+                <button mat-raised-button color="warn">Cancel</button>
+            </mat-card-actions>
+        </mat-card>
+    </div>
+</div>
+
+
+<ng-template #dialogTemplate>
+<mat-dialog-content>
+    <div *ngFor="let patient of getallpatientdata">
+        <ng-container *ngIf="patient.userId == getdata.patientId">
+            <div class="col-6">
+            <img mat-card-sm-image src="{{patient.imageFile}}" class="doctor-img">
+            <p class="appointment-text">Patient Name: {{patient.firstName + ' ' + patient.lastName}}</p>
+            </div>
+        </ng-container>
+    </div>
+   
+    <p class="appointment-text">Appointment Date: {{getdata.appointmentDate | date: 'shortDate'}}</p>
+    <p class="appointment-text">Appointment Date: {{getdata.appinementTime | date:'shortTime'}}</p>
+    <p class="appointment-text">Chief Complaint: {{getdata.chiefcomplaint}}</p>
+    <p [style.color]="getdata.appointmentStatus === 'Scheduled' ? 'green' : 'red'" class="appointment-text">Appointment Status: {{getdata.appointmentStatus}}</p>
+   
+   
+    <form [formGroup]="soapnotesform">
+        <mat-form-field>
+          <mat-label>Subjective</mat-label>
+          <textarea matInput formControlName="subjective"></textarea>
+        </mat-form-field>
+  
+        <mat-form-field>
+          <mat-label>Objective</mat-label>
+          <textarea matInput formControlName="objective"></textarea>
+        </mat-form-field>
+  
+        <mat-form-field>
+          <mat-label>Assessment</mat-label>
+          <textarea matInput formControlName="assessment"></textarea>
+        </mat-form-field>
+  
+        <mat-form-field>
+          <mat-label>Plan</mat-label>
+          <textarea matInput formControlName="plan"></textarea>
+        </mat-form-field>
+  
+        <button class="mt-3" mat-raised-button color="primary"  (click)="submitsoapnotes()" [disabled]="!soapnotesform.valid">Submit</button>
+    <button class="mt-3" mat-raised-button mat-dialog-close  color="danger" (click)="closeDialog()">Close</button>
+
+      </form>
+
+</mat-dialog-content>
+
+  <div mat-dialog-actions>
+  </div>
+
+</ng-template>
+
+
+
+
+

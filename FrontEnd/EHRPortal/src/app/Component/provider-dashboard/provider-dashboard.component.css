@@ -1,0 +1,246 @@
+
+.patient-toolbar {
+  display: flex;
+  align-items: center;
+  padding: 0 16px;
+  height: 64px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+  gap: 12px;
+}
+
+.toolbar-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.logo-img {
+  width: 56px;
+  height: 56px;
+  object-fit: cover;
+  border-radius: 6px;
+  flex: 0 0 auto;
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.app-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #ffffff;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+
+.welcome-text {
+  font-size: 13px;
+  color: rgba(255,255,255,0.9);
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+
+.spacer {
+  flex: 1 1 auto;
+}
+
+.toolbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 0 0 auto;
+}
+
+.toolbar-actions a[mat-stroked-button] {
+  text-transform: none;
+  font-weight: 600;
+  height: 36px;
+  line-height: 36px;
+}
+
+.profile-circle {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid rgba(255,255,255,0.12);
+  display: block;
+}
+
+.profile-initials {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.12);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+/* Ensure main content fills remaining height */
+.patient-content {
+  padding: 16px;
+  min-height: calc(100vh - 64px);
+  background: #f5f7fa;
+}
+
+/* Focus and hover states for accessibility */
+button:focus, a:focus {
+  outline: 3px solid rgba(21,101,192,0.18);
+  outline-offset: 2px;
+}
+
+button:hover .profile-circle,
+button:focus .profile-circle {
+  transform: scale(1.03);
+  transition: transform 120ms ease-in-out;
+}
+
+/* Small screens: collapse some elements */
+@media (max-width: 720px) {
+  .welcome-text { display: none; }
+  .app-title { font-size: 16px; }
+  .toolbar-actions a[mat-stroked-button] { display: none; } /* show via menu if needed */
+  .patient-toolbar { padding: 0 8px; height: 56px; }
+  .logo-img { width: 48px; height: 48px; }
+  .profile-circle, .profile-initials { width: 36px; height: 36px; font-size: 13px; }
+}
+
+/* Optional: style material menu (component-scoped) */
+:host ::ng-deep .mat-menu-panel {
+  min-width: 200px;
+  padding: 4px 0;
+}
+
+.patient-toolbar {
+  display: flex;
+  align-items: center;
+  padding: 0 16px;
+  height: 64px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+  gap: 12px;
+}
+
+.toolbar-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.logo-img {
+  width: 56px;
+  height: 56px;
+  object-fit: cover;
+  border-radius: 6px;
+  flex: 0 0 auto;
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.app-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #ffffff;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+
+.welcome-text {
+  font-size: 13px;
+  color: rgba(255,255,255,0.9);
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+
+.spacer {
+  flex: 1 1 auto;
+}
+
+.toolbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 0 0 auto;
+}
+
+.toolbar-actions a[mat-stroked-button] {
+  text-transform: none;
+  font-weight: 600;
+  height: 36px;
+  line-height: 36px;
+}
+
+.profile-circle {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid rgba(255,255,255,0.12);
+  display: block;
+}
+
+.profile-initials {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.12);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+/* Ensure main content fills remaining height */
+.patient-content {
+  padding: 16px;
+  min-height: calc(100vh - 64px);
+  background: #f5f7fa;
+}
+
+/* Focus and hover states for accessibility */
+button:focus, a:focus {
+  outline: 3px solid rgba(21,101,192,0.18);
+  outline-offset: 2px;
+}
+
+button:hover .profile-circle,
+button:focus .profile-circle {
+  transform: scale(1.03);
+  transition: transform 120ms ease-in-out;
+}
+
+/* Small screens: collapse some elements */
+@media (max-width: 720px) {
+  .welcome-text { display: none; }
+  .app-title { font-size: 16px; }
+  .toolbar-actions a[mat-stroked-button] { display: none; } /* show via menu if needed */
+  .patient-toolbar { padding: 0 8px; height: 56px; }
+  .logo-img { width: 48px; height: 48px; }
+  .profile-circle, .profile-initials { width: 36px; height: 36px; font-size: 13px; }
+}
+
+/* Optional: style material menu (component-scoped) */
+:host ::ng-deep .mat-menu-panel {
+  min-width: 200px;
+  padding: 4px 0;
+}

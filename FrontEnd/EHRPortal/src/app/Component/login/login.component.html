@@ -1,0 +1,71 @@
+<div class="login-page">
+  <mat-card class="login-card" appearance="outlined">
+    <div class="login-header">
+      <img src="../../../assets/Logo/hospital-logo.svg" alt="Hospital Logo" class="logo" />
+      <div class="brand">
+        <h1>CityCare Hospital</h1>
+        <p>Electronic Health Records Portal</p>
+      </div>
+    </div>
+
+    <div class="role-toggle">
+      <mat-button-toggle-group name="role" aria-label="Select role" value="patient">
+        <mat-button-toggle value="patient" (click)="showLogin('patient')">Patient</mat-button-toggle>
+        <mat-button-toggle value="provider" (click)="showLogin('provider')">Provider</mat-button-toggle>
+      </mat-button-toggle-group>
+    </div>
+
+    <div class="card-content">
+      <div *ngIf="showLoginForm">
+        <h2 class="section-title" *ngIf="showPatientLoginForm">Patient Login</h2>
+        <h2 class="section-title" *ngIf="showProviderLoginForm">Provider Login</h2>
+
+        <form class="login-form" *ngIf="!isLoginSuccessful" [formGroup]="loginform" (ngSubmit)="onLogin()">
+          <mat-form-field appearance="outline" class="full-width">
+            <mat-label>Username</mat-label>
+            <mat-icon matPrefix>person</mat-icon>
+            <input matInput formControlName="username" placeholder="e.g. EC_ABC123" required />
+          </mat-form-field>
+
+          <mat-form-field appearance="outline" class="full-width">
+            <mat-label>Password</mat-label>
+            <mat-icon matPrefix>lock</mat-icon>
+            <input matInput formControlName="password" [type]="hide() ? 'password' : 'text'" required />
+            <button mat-icon-button matSuffix type="button" (click)="togglePasswordVisibility($event)" [attr.aria-label]="'Toggle password'">
+              <mat-icon>{{ hide() ? 'visibility_off' : 'visibility' }}</mat-icon>
+            </button>
+          </mat-form-field>
+
+          <div class="actions">
+            <button mat-flat-button color="primary" class="submit-btn" [disabled]="loginform.invalid" type="submit">Login</button>
+            <a class="link" routerLink="/forgot-password">Forgot password?</a>
+          </div>
+
+          <div class="register">
+            <span *ngIf="showPatientLoginForm">New here?</span>
+            <a color="primary" routerLink="/patient" *ngIf="showPatientLoginForm">Patient Register</a>
+
+            <span *ngIf="showProviderLoginForm">New here?</span>
+            <a color="primary" routerLink="/provider" *ngIf="showProviderLoginForm">Provider Register</a>
+          </div>
+        </form>
+      </div>
+
+      <form *ngIf="isLoginSuccessful" class="otp-form" [formGroup]="verifytform" (ngSubmit)="onOTP()">
+        <mat-form-field appearance="outline" class="full-width">
+          <mat-label>OTP</mat-label>
+          <input matInput formControlName="otp" placeholder="Enter one-time passcode" required />
+        </mat-form-field>
+        <div class="actions">
+          <button mat-flat-button color="accent" type="submit">Submit OTP</button>
+        </div>
+      </form>
+    </div>
+
+    <mat-divider></mat-divider>
+
+    <div class="card-footer">
+      <small>Need help? Contact IT support at <a href="tel:+18001234567">1-800-123-4567</a></small>
+    </div>
+  </mat-card>
+</div>

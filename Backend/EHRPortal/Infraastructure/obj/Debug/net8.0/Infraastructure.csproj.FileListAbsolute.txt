@@ -1,0 +1,60 @@
+D:\Sdfolder\SmartData\EHRApplication\EHRPortal\Backend\EHRPortal\Infraastructure\obj\Debug\net8.0\Infraastructure.csproj.AssemblyReference.cache
+D:\Sdfolder\SmartData\EHRApplication\EHRPortal\Backend\EHRPortal\Infraastructure\obj\Debug\net8.0\Infraastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\Sdfolder\SmartData\EHRApplication\EHRPortal\Backend\EHRPortal\Infraastructure\obj\Debug\net8.0\Infraastructure.AssemblyInfoInputs.cache
+D:\Sdfolder\SmartData\EHRApplication\EHRPortal\Backend\EHRPortal\Infraastructure\obj\Debug\net8.0\Infraastructure.AssemblyInfo.cs
+D:\Sdfolder\SmartData\EHRApplication\EHRPortal\Backend\EHRPortal\Infraastructure\obj\Debug\net8.0\Infraastructure.csproj.CoreCompileInputs.cache
+D:\Sdfolder\SmartData\EHRApplication\EHRPortal\Backend\EHRPortal\Infraastructure\obj\Debug\net8.0\Infraastructure.sourcelink.json
+D:\Sdfolder\SmartData\EHRApplication\EHRPortal\Backend\EHRPortal\Infraastructure\bin\Debug\net8.0\Infraastructure.deps.json
+D:\Sdfolder\SmartData\EHRApplication\EHRPortal\Backend\EHRPortal\Infraastructure\bin\Debug\net8.0\Infraastructure.runtimeconfig.json
+D:\Sdfolder\SmartData\EHRApplication\EHRPortal\Backend\EHRPortal\Infraastructure\bin\Debug\net8.0\Infraastructure.dll
+D:\Sdfolder\SmartData\EHRApplication\EHRPortal\Backend\EHRPortal\Infraastructure\bin\Debug\net8.0\Infraastructure.pdb
+D:\Sdfolder\SmartData\EHRApplication\EHRPortal\Backend\EHRPortal\Infraastructure\bin\Debug\net8.0\App.Core.dll
+D:\Sdfolder\SmartData\EHRApplication\EHRPortal\Backend\EHRPortal\Infraastructure\bin\Debug\net8.0\Domain.dll
+D:\Sdfolder\SmartData\EHRApplication\EHRPortal\Backend\EHRPortal\Infraastructure\bin\Debug\net8.0\App.Core.pdb
+D:\Sdfolder\SmartData\EHRApplication\EHRPortal\Backend\EHRPortal\Infraastructure\bin\Debug\net8.0\Domain.pdb
+D:\Sdfolder\SmartData\EHRApplication\EHRPortal\Backend\EHRPortal\Infraastructure\obj\Debug\net8.0\Infraast.D2A8161A.Up2Date
+D:\Sdfolder\SmartData\EHRApplication\EHRPortal\Backend\EHRPortal\Infraastructure\obj\Debug\net8.0\Infraastructure.dll
+D:\Sdfolder\SmartData\EHRApplication\EHRPortal\Backend\EHRPortal\Infraastructure\obj\Debug\net8.0\refint\Infraastructure.dll
+D:\Sdfolder\SmartData\EHRApplication\EHRPortal\Backend\EHRPortal\Infraastructure\obj\Debug\net8.0\Infraastructure.pdb
+D:\Sdfolder\SmartData\EHRApplication\EHRPortal\Backend\EHRPortal\Infraastructure\obj\Debug\net8.0\Infraastructure.genruntimeconfig.cache
+D:\Sdfolder\SmartData\EHRApplication\EHRPortal\Backend\EHRPortal\Infraastructure\obj\Debug\net8.0\ref\Infraastructure.dll
+C:\Users\dushyantbhambore\Desktop\EHRPortal\Backend\EHRPortal\Infraastructure\bin\Debug\net8.0\Infraastructure.deps.json
+C:\Users\dushyantbhambore\Desktop\EHRPortal\Backend\EHRPortal\Infraastructure\bin\Debug\net8.0\Infraastructure.runtimeconfig.json
+C:\Users\dushyantbhambore\Desktop\EHRPortal\Backend\EHRPortal\Infraastructure\bin\Debug\net8.0\Infraastructure.dll
+C:\Users\dushyantbhambore\Desktop\EHRPortal\Backend\EHRPortal\Infraastructure\bin\Debug\net8.0\Infraastructure.pdb
+C:\Users\dushyantbhambore\Desktop\EHRPortal\Backend\EHRPortal\Infraastructure\bin\Debug\net8.0\App.Core.dll
+C:\Users\dushyantbhambore\Desktop\EHRPortal\Backend\EHRPortal\Infraastructure\bin\Debug\net8.0\Domain.dll
+C:\Users\dushyantbhambore\Desktop\EHRPortal\Backend\EHRPortal\Infraastructure\bin\Debug\net8.0\App.Core.pdb
+C:\Users\dushyantbhambore\Desktop\EHRPortal\Backend\EHRPortal\Infraastructure\bin\Debug\net8.0\Domain.pdb
+C:\Users\dushyantbhambore\Desktop\EHRPortal\Backend\EHRPortal\Infraastructure\obj\Debug\net8.0\Infraastructure.csproj.AssemblyReference.cache
+C:\Users\dushyantbhambore\Desktop\EHRPortal\Backend\EHRPortal\Infraastructure\obj\Debug\net8.0\Infraastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dushyantbhambore\Desktop\EHRPortal\Backend\EHRPortal\Infraastructure\obj\Debug\net8.0\Infraastructure.AssemblyInfoInputs.cache
+C:\Users\dushyantbhambore\Desktop\EHRPortal\Backend\EHRPortal\Infraastructure\obj\Debug\net8.0\Infraastructure.AssemblyInfo.cs
+C:\Users\dushyantbhambore\Desktop\EHRPortal\Backend\EHRPortal\Infraastructure\obj\Debug\net8.0\Infraastructure.csproj.CoreCompileInputs.cache
+C:\Users\dushyantbhambore\Desktop\EHRPortal\Backend\EHRPortal\Infraastructure\obj\Debug\net8.0\Infraastructure.sourcelink.json
+C:\Users\dushyantbhambore\Desktop\EHRPortal\Backend\EHRPortal\Infraastructure\obj\Debug\net8.0\Infraast.D2A8161A.Up2Date
+C:\Users\dushyantbhambore\Desktop\EHRPortal\Backend\EHRPortal\Infraastructure\obj\Debug\net8.0\Infraastructure.dll
+C:\Users\dushyantbhambore\Desktop\EHRPortal\Backend\EHRPortal\Infraastructure\obj\Debug\net8.0\refint\Infraastructure.dll
+C:\Users\dushyantbhambore\Desktop\EHRPortal\Backend\EHRPortal\Infraastructure\obj\Debug\net8.0\Infraastructure.pdb
+C:\Users\dushyantbhambore\Desktop\EHRPortal\Backend\EHRPortal\Infraastructure\obj\Debug\net8.0\Infraastructure.genruntimeconfig.cache
+C:\Users\dushyantbhambore\Desktop\EHRPortal\Backend\EHRPortal\Infraastructure\obj\Debug\net8.0\ref\Infraastructure.dll
+D:\EHRPortal (3)\EHRPortal\Backend\EHRPortal\Infraastructure\bin\Debug\net8.0\Infraastructure.deps.json
+D:\EHRPortal (3)\EHRPortal\Backend\EHRPortal\Infraastructure\bin\Debug\net8.0\Infraastructure.runtimeconfig.json
+D:\EHRPortal (3)\EHRPortal\Backend\EHRPortal\Infraastructure\bin\Debug\net8.0\Infraastructure.dll
+D:\EHRPortal (3)\EHRPortal\Backend\EHRPortal\Infraastructure\bin\Debug\net8.0\Infraastructure.pdb
+D:\EHRPortal (3)\EHRPortal\Backend\EHRPortal\Infraastructure\bin\Debug\net8.0\App.Core.dll
+D:\EHRPortal (3)\EHRPortal\Backend\EHRPortal\Infraastructure\bin\Debug\net8.0\Domain.dll
+D:\EHRPortal (3)\EHRPortal\Backend\EHRPortal\Infraastructure\bin\Debug\net8.0\App.Core.pdb
+D:\EHRPortal (3)\EHRPortal\Backend\EHRPortal\Infraastructure\bin\Debug\net8.0\Domain.pdb
+D:\EHRPortal (3)\EHRPortal\Backend\EHRPortal\Infraastructure\obj\Debug\net8.0\Infraastructure.csproj.AssemblyReference.cache
+D:\EHRPortal (3)\EHRPortal\Backend\EHRPortal\Infraastructure\obj\Debug\net8.0\Infraastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\EHRPortal (3)\EHRPortal\Backend\EHRPortal\Infraastructure\obj\Debug\net8.0\Infraastructure.AssemblyInfoInputs.cache
+D:\EHRPortal (3)\EHRPortal\Backend\EHRPortal\Infraastructure\obj\Debug\net8.0\Infraastructure.AssemblyInfo.cs
+D:\EHRPortal (3)\EHRPortal\Backend\EHRPortal\Infraastructure\obj\Debug\net8.0\Infraastructure.csproj.CoreCompileInputs.cache
+D:\EHRPortal (3)\EHRPortal\Backend\EHRPortal\Infraastructure\obj\Debug\net8.0\Infraastructure.sourcelink.json
+D:\EHRPortal (3)\EHRPortal\Backend\EHRPortal\Infraastructure\obj\Debug\net8.0\Infraast.D2A8161A.Up2Date
+D:\EHRPortal (3)\EHRPortal\Backend\EHRPortal\Infraastructure\obj\Debug\net8.0\Infraastructure.dll
+D:\EHRPortal (3)\EHRPortal\Backend\EHRPortal\Infraastructure\obj\Debug\net8.0\refint\Infraastructure.dll
+D:\EHRPortal (3)\EHRPortal\Backend\EHRPortal\Infraastructure\obj\Debug\net8.0\Infraastructure.pdb
+D:\EHRPortal (3)\EHRPortal\Backend\EHRPortal\Infraastructure\obj\Debug\net8.0\Infraastructure.genruntimeconfig.cache
+D:\EHRPortal (3)\EHRPortal\Backend\EHRPortal\Infraastructure\obj\Debug\net8.0\ref\Infraastructure.dll

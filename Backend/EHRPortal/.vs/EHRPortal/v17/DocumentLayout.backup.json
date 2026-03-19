@@ -1,0 +1,118 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\EHRPortal (3)\\EHRPortal\\Backend\\EHRPortal\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C2027A71-E3B7-3AA3-E126-CFE6A7826BE9}|EHRPortal\\EHRPortal.csproj|d:\\ehrportal (3)\\ehrportal\\backend\\ehrportal\\ehrportal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2027A71-E3B7-3AA3-E126-CFE6A7826BE9}|EHRPortal\\EHRPortal.csproj|solutionrelative:ehrportal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2027A71-E3B7-3AA3-E126-CFE6A7826BE9}|EHRPortal\\EHRPortal.csproj|d:\\ehrportal (3)\\ehrportal\\backend\\ehrportal\\ehrportal\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2027A71-E3B7-3AA3-E126-CFE6A7826BE9}|EHRPortal\\EHRPortal.csproj|solutionrelative:ehrportal\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBAF0A29-AE16-599A-7BCD-C5CC0FD4A039}|App.Core\\App.Core.csproj|d:\\ehrportal (3)\\ehrportal\\backend\\ehrportal\\app.core\\apps\\appoinment\\patientappoinemnt\\query\\getallappoinmentforpatient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBAF0A29-AE16-599A-7BCD-C5CC0FD4A039}|App.Core\\App.Core.csproj|solutionrelative:app.core\\apps\\appoinment\\patientappoinemnt\\query\\getallappoinmentforpatient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBAF0A29-AE16-599A-7BCD-C5CC0FD4A039}|App.Core\\App.Core.csproj|d:\\ehrportal (3)\\ehrportal\\backend\\ehrportal\\app.core\\apps\\appoinment\\patientappoinemnt\\command\\updatepatientappoinmentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBAF0A29-AE16-599A-7BCD-C5CC0FD4A039}|App.Core\\App.Core.csproj|solutionrelative:app.core\\apps\\appoinment\\patientappoinemnt\\command\\updatepatientappoinmentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBAF0A29-AE16-599A-7BCD-C5CC0FD4A039}|App.Core\\App.Core.csproj|d:\\ehrportal (3)\\ehrportal\\backend\\ehrportal\\app.core\\apps\\appoinment\\patientappoinemnt\\query\\getallappoinmentbyproviderid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBAF0A29-AE16-599A-7BCD-C5CC0FD4A039}|App.Core\\App.Core.csproj|solutionrelative:app.core\\apps\\appoinment\\patientappoinemnt\\query\\getallappoinmentbyproviderid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2027A71-E3B7-3AA3-E126-CFE6A7826BE9}|EHRPortal\\EHRPortal.csproj|d:\\ehrportal (3)\\ehrportal\\backend\\ehrportal\\ehrportal\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C2027A71-E3B7-3AA3-E126-CFE6A7826BE9}|EHRPortal\\EHRPortal.csproj|solutionrelative:ehrportal\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\EHRPortal (3)\\EHRPortal\\Backend\\EHRPortal\\EHRPortal\\Program.cs",
+              "RelativeDocumentMoniker": "EHRPortal\\Program.cs",
+              "ToolTip": "D:\\EHRPortal (3)\\EHRPortal\\Backend\\EHRPortal\\EHRPortal\\Program.cs",
+              "RelativeToolTip": "EHRPortal\\Program.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T18:17:05.931Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UpdatePatientAppoinmentCommand.cs",
+              "DocumentMoniker": "D:\\EHRPortal (3)\\EHRPortal\\Backend\\EHRPortal\\App.Core\\Apps\\Appoinment\\PatientAppoinemnt\\Command\\UpdatePatientAppoinmentCommand.cs",
+              "RelativeDocumentMoniker": "App.Core\\Apps\\Appoinment\\PatientAppoinemnt\\Command\\UpdatePatientAppoinmentCommand.cs",
+              "ToolTip": "D:\\EHRPortal (3)\\EHRPortal\\Backend\\EHRPortal\\App.Core\\Apps\\Appoinment\\PatientAppoinemnt\\Command\\UpdatePatientAppoinmentCommand.cs",
+              "RelativeToolTip": "App.Core\\Apps\\Appoinment\\PatientAppoinemnt\\Command\\UpdatePatientAppoinmentCommand.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAAACYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T10:46:33.542Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GetAllAppoinmentForPatient.cs",
+              "DocumentMoniker": "D:\\EHRPortal (3)\\EHRPortal\\Backend\\EHRPortal\\App.Core\\Apps\\Appoinment\\PatientAppoinemnt\\Query\\GetAllAppoinmentForPatient.cs",
+              "RelativeDocumentMoniker": "App.Core\\Apps\\Appoinment\\PatientAppoinemnt\\Query\\GetAllAppoinmentForPatient.cs",
+              "ToolTip": "D:\\EHRPortal (3)\\EHRPortal\\Backend\\EHRPortal\\App.Core\\Apps\\Appoinment\\PatientAppoinemnt\\Query\\GetAllAppoinmentForPatient.cs",
+              "RelativeToolTip": "App.Core\\Apps\\Appoinment\\PatientAppoinemnt\\Query\\GetAllAppoinmentForPatient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T10:46:32.621Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GetAllAppoinmentByProviderId.cs",
+              "DocumentMoniker": "D:\\EHRPortal (3)\\EHRPortal\\Backend\\EHRPortal\\App.Core\\Apps\\Appoinment\\PatientAppoinemnt\\Query\\GetAllAppoinmentByProviderId.cs",
+              "RelativeDocumentMoniker": "App.Core\\Apps\\Appoinment\\PatientAppoinemnt\\Query\\GetAllAppoinmentByProviderId.cs",
+              "ToolTip": "D:\\EHRPortal (3)\\EHRPortal\\Backend\\EHRPortal\\App.Core\\Apps\\Appoinment\\PatientAppoinemnt\\Query\\GetAllAppoinmentByProviderId.cs",
+              "RelativeToolTip": "App.Core\\Apps\\Appoinment\\PatientAppoinemnt\\Query\\GetAllAppoinmentByProviderId.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T10:46:28.385Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\EHRPortal (3)\\EHRPortal\\Backend\\EHRPortal\\EHRPortal\\appsettings.json",
+              "RelativeDocumentMoniker": "EHRPortal\\appsettings.json",
+              "ToolTip": "D:\\EHRPortal (3)\\EHRPortal\\Backend\\EHRPortal\\EHRPortal\\appsettings.json",
+              "RelativeToolTip": "EHRPortal\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-19T09:43:31.279Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\EHRPortal (3)\\EHRPortal\\Backend\\EHRPortal\\EHRPortal\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "EHRPortal\\Controllers\\UserController.cs",
+              "ToolTip": "D:\\EHRPortal (3)\\EHRPortal\\Backend\\EHRPortal\\EHRPortal\\Controllers\\UserController.cs",
+              "RelativeToolTip": "EHRPortal\\Controllers\\UserController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAADgvyQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T09:41:01.65Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

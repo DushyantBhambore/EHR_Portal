@@ -1,0 +1,35 @@
+<div class="container" style="text-align: center;">
+    <h1 style="margin-bottom: 20px;">Appointments</h1>
+    <div class="row justify-content-center">
+        <mat-card class="example-card" *ngFor="let ap of appoinmentdata" appearance="outlined" style="max-width: 500px; margin: 20px;">
+            <mat-card-header>
+                <mat-card-title-group>
+                    <mat-card-title>
+                        <div *ngFor="let patient of providerbyspecialisationdata">
+                            <ng-container *ngIf="patient.userId == ap.providerId">
+                                <p class="appointment-text">Doctor: {{patient.firstName + ' ' + patient.lastName}}</p>
+                                <img mat-card-sm-image src="{{patient.imageFile}}" class="doctor-img">
+                            </ng-container>
+                        </div>
+                        <div *ngFor="let specialisation of specialisationdata">
+                            <ng-container *ngIf="specialisation.specialisationId == ap.specialisationId">
+                                <p class="appointment-text">Specialisation: {{specialisation.specialisationName}}</p>
+                            </ng-container>
+                        </div>
+                    </mat-card-title>
+                    <mat-card-subtitle>
+                        <p class="appointment-text">Appointment Date: {{ap.appointmentDate | date: 'shortDate'}}</p>
+                        <p class="appointment-text">Appointment Time: {{ap.appinementTime| date:'shortTime'}}</p>
+                        <p [style.color]="ap.appointmentStatus === 'Scheduled' ? 'green' : 'red'" class="appointment-text">Appointment Status: {{ap.appointmentStatus}}</p>
+                        <p class="appointment-text">Chief Complaint: {{ap.chiefcomplaint}}</p>
+                    </mat-card-subtitle>
+                </mat-card-title-group>
+            </mat-card-header>
+            <mat-card-actions class="action-buttons">
+                <button mat-raised-button color="primary">Edit</button>
+                <span class="action-spacing"></span>
+                <button mat-raised-button color="warn">Cancel</button>
+            </mat-card-actions>
+        </mat-card>
+    </div>
+</div>
